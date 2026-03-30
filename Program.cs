@@ -1,17 +1,22 @@
-namespace Projeto_Controle_Vendas
+using System;
+using System.Windows.Forms;
+using CadastroClientes.UI; // Importa o namespace onde está o FormCadastroClientes
+
+namespace ProjetoControleVendas
 {
     internal static class Program
     {
         /// <summary>
-        ///  The main entry point for the application.
+        /// Ponto de entrada principal da aplicação.
         /// </summary>
         [STAThread]
         static void Main()
         {
-            // To customize application configuration such as set high DPI settings or default font,
-            // see https://aka.ms/applicationconfiguration.
-            ApplicationConfiguration.Initialize();
-            Application.Run(new Form1());
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+
+            // Inicializa o formulário principal
+            Application.Run(new FormCadastroClientes());
         }
     }
 }
